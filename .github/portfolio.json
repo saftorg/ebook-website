@@ -1,0 +1,9 @@
+{
+  "deploy": {
+    "domain": "ebook.saftapologetics.com",
+    "install": "npm install --legacy-peer-deps --no-audit --no-fund",
+    "build": "NITRO_PRESET=cloudflare-module npx nuxi build",
+    "assets": ".output/public",
+    "entry": ".output/server/index.mjs"
+  }
+}
